@@ -1,0 +1,52 @@
+                                                   The FREQ Procedure
+
+                                                       Cumulative    Cumulative
+Prefer to buy Gap Clothes    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------
+no                                  28     70.00           28        70.00
+yes                                 12     30.00           40       100.00
+
+                                                                            Cumulative    Cumulative
+Prefer styles that have stood the test of time    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------------------------------
+disagree a lot                                           10     25.00           10        25.00
+disagree a little                                         6     15.00           16        40.00
+neither agree nor disagree                               11     27.50           27        67.50
+agree a little                                            7     17.50           34        85.00
+agree a lot                                               6     15.00           40       100.00
+
+                                                                            Cumulative    Cumulative
+Like to keep up with the latest fashion trends    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------------------------------
+disagree a lot                                           12     30.00           12        30.00
+disagree a little                                         4     10.00           16        40.00
+neither agree nor disagree                                5     12.50           21        52.50
+agree a little                                           11     27.50           32        80.00
+agree a lot                                               8     20.00           40       100.00
+
+                                                                  Cumulative    Cumulative
+I dress to please myself, not others    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------------------
+disagree a lot                                  5     12.50            5        12.50
+disagree a little                               7     17.50           12        30.00
+neither agree nor disagree                     10     25.00           22        55.00
+agree a little                                 10     25.00           32        80.00
+agree a lot                                     8     20.00           40       100.00
+
+                                                                          Cumulative    Cumulative
+I have favorite clothing brands I stick with    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------------------------------
+disagree a lot                                          9     22.50            9        22.50
+disagree a little                                       8     20.00           17        42.50
+neither agree nor disagree                              9     22.50           26        65.00
+agree a little                                          5     12.50           31        77.50
+agree a lot                                             9     22.50           40       100.00
+
+                                                                           Cumulative    Cumulative
+I prefer wearing the highest quality clothing    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------------------------------
+disagree a lot                                          10     25.00           10        25.00
+disagree a little                                       10     25.00           20        50.00
+neither agree nor disagree                               7     17.50           27        67.50
+agree a little                                           9     22.50           36        90.00
+agree a lot                                              4     10.00           40       100.00
