@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_recode_freq",
+  "source_file": "SAS_code.sas",
+  "source_blob_sha": "14e45a7ca89ef823230a79a98d32b3e1438fc756",
+  "source_commit": "f33a8c62bc0883051ef74f8db4349bba0db34caa",
+  "notes": "Recode block (dummy-coded survey columns -> 1-5 Likert attitude scores, with PROC FORMAT value labels) plus the author's PROC FREQ tables call, run unmodified. The original's `infile bigrec` read a proprietary fixed-column survey extract from a local path not present in the repo; substituted with a small inline sample (40 rows) carrying the same named dummy columns the original INPUT statement declares."
+}

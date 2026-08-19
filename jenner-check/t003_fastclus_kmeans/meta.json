@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_fastclus_kmeans",
+  "source_file": "SAS_code.sas",
+  "source_blob_sha": "14e45a7ca89ef823230a79a98d32b3e1438fc756",
+  "source_commit": "f33a8c62bc0883051ef74f8db4349bba0db34caa",
+  "notes": "The author's k-means step unmodified: PROC FASTCLUS (maxclusters=4, maxiter=100) on the two rotated factor scores plus four Likert attitude scores, followed by PROC SORT by cluster and PROC MEANS profiling each cluster's demographics/brand-affinity variables. Fed with a small inline sample (60 rows, 4 loosely separated groups) shaped like the author's clusready dataset, since the real input chains from PROC FACTOR output on a proprietary survey extract not present in the repo."
+}

@@ -1,0 +1,39 @@
+
+Eigenvalues of the Correlation Matrix
+             Eigenvalue   Difference   Proportion   Cumulative
+  Factor 1       3.8533       1.6713       0.4817       0.4817
+  Factor 2       2.1820       1.6154       0.2728       0.7544
+  Factor 3       0.5667       0.0779       0.0708       0.8253
+  Factor 4       0.4888       0.1619       0.0611       0.8863
+  Factor 5       0.3269       0.0734       0.0409       0.9272
+  Factor 6       0.2535       0.0637       0.0317       0.9589
+  Factor 7       0.1898       0.0508       0.0237       0.9826
+  Factor 8       0.1390       0.0000       0.0174       1.0000
+
+Factor Pattern
+                Factor1    Factor2
+often_buy_clothes    -0.8296    -0.1263
+fashion_mags    -0.8536    -0.1045
+experiment_new_styles    -0.8835     0.0053
+buy_celebrity_products    -0.8890    -0.1146
+designer_label_image    -0.7544    -0.0958
+functionality_important    -0.0829    -0.9213
+make_clothes_last    -0.1449    -0.8720
+comfort_important    -0.0509    -0.8886
+
+Final Communality Estimates
+often_buy_clothes     0.7042
+fashion_mags     0.7395
+experiment_new_styles     0.7806
+buy_celebrity_products     0.8035
+designer_label_image     0.5783
+functionality_important     0.8556
+make_clothes_last     0.7814
+comfort_important     0.7922
+
+Variance Explained by Each Factor
+SS Loadings              3.5873     2.4481
+Proportion Var           0.4484     0.3060
+Cumulative Var           0.4484     0.7544
+
+Overall MSA: 0.7693

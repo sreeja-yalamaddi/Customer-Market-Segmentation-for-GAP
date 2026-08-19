@@ -1,0 +1,15 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA myvars
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: Read 60 rows from DATALINES.
+NOTE: Wrote myvars (60 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FACTOR data=myvars
+
+NOTE: Using Python numpy version 2.5.1
+NOTE: ODS plot written: factor_scree.spec.json
+NOTE: PROC FACTOR completed.

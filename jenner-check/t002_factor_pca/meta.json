@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_factor_pca",
+  "source_file": "SAS_code.sas",
+  "source_blob_sha": "14e45a7ca89ef823230a79a98d32b3e1438fc756",
+  "source_commit": "f33a8c62bc0883051ef74f8db4349bba0db34caa",
+  "notes": "The author's PROC FACTOR call unmodified: principal-components extraction (method=principal, mineigen=1), varimax rotation, 2 factors, MSA + scree + scored output. Fed with a small inline sample (60 rows) shaped like the author's myvars attitude columns, since the real input comes from an upstream recode of a proprietary survey extract not present in the repo."
+}
